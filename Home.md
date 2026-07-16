@@ -7,3 +7,5 @@
 `[[Home:Test|Home]]`[[Home:Test|Home]]
 
 `[[Home|Home:Test]]` [[Home|Home:Test]]
+
+`[[neue Seite|Home:neu]]` [[neue Seite|Home:neu]]

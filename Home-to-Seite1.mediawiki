@@ -1,0 +1,2 @@
+Mediawiki
+[[Home:Seite1|home to Seite 1]]
